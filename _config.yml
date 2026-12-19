@@ -25,13 +25,13 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Yidong Jiang"
-  avatar           : "images/avatar.png"
+  avatar           : "images/avatar.jpg"
   bio              : "M.S. in Machine Learning<br>@ Carnegie Mellon University"
   research_interests: "Graph learning, Multi-Agent Systems, Agent & LLM evaluation, Agent Evolution"
   location         : "Pittsburgh, PA, USA"
   employer         :
   pubmed           : 
-  googlescholar    :  # e.g., "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
+  googlescholar    : "https://scholar.google.com/citations?user=gsnMu7gAAAAJ"
   email            : "yidongj@andrew.cmu.edu"
   researchgate     :
   uri              :

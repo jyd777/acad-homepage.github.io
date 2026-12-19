@@ -116,13 +116,6 @@
 
     }
 
-    @include breakpoint($x-large) {
-        .paper-box-text p:first-child {
-            white-space: nowrap;
-        }
-    }
-
-
 }
 
 $scroll_offset : 2em;
@@ -172,4 +165,47 @@ h1:before, .anchor:before {
     ul {
         margin: 0.75rem 0 0;
     }
+}
+
+.masthead,
+.masthead .greedy-nav,
+.masthead .greedy-nav button,
+.masthead .greedy-nav .hidden-links {
+    background-color: #ADC2E8;
+    border-color: #ADC2E8;
+}
+
+.masthead .greedy-nav a {
+    color: #fff;
+}
+
+.masthead .greedy-nav a:hover,
+.masthead .greedy-nav .hidden-links a:hover {
+    color: #fff;
+}
+
+.masthead .greedy-nav .visible-links a:before,
+.masthead button:not(.close) .navicon,
+.masthead button .navicon:before,
+.masthead button .navicon:after {
+    background: #fff;
+}
+
+.masthead .greedy-nav .visible-links a:before {
+    height: 2px;
+}
+
+.masthead .greedy-nav .hidden-links a:hover {
+    background: rgba(0, 0, 0, 0.12);
+}
+
+.masthead .greedy-nav .hidden-links:before,
+.masthead .greedy-nav .hidden-links:after {
+    border-color: #ADC2E8 transparent;
+}
+
+.masthead .greedy-nav a:focus-visible,
+.masthead .greedy-nav button:focus-visible {
+    outline: 2px solid #484e58;
+    outline-offset: 2px;
 }
